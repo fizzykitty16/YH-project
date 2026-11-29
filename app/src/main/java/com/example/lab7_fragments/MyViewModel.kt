@@ -10,6 +10,6 @@ class MyViewModel : ViewModel() {
         get() = selectedDate
 
     init {
-        selectedDate.value = "default"
+        selectedDate.value = "No date selected"
     }
 }
